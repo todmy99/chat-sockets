@@ -13,3 +13,15 @@ El servidor maneja varias conexiones simultáneamente sin usar librerías extern
    Abre una terminal en la carpeta del proyecto y ejecuta:
    ```bash
    python server.py
+   
+2. **Ejecutar el cliente**
+
+   En otra terminal (o varias, si querés varios usuarios), ejecuta:
+   ```bash
+   python client.py
+
+3. **Salir del chat**
+
+   En el cliente, para desconectarte del servidor de forma segura, escribí:
+   ```bash
+   /salir
